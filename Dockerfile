@@ -33,8 +33,8 @@
 # compose files work unchanged: binary at /app/llama-swap, config expected at
 # /app/config.yaml, working dir /app.
 
-ARG LS_VERSION=279
-ARG LS_SHA256=986893f2a3e005a657ceae8a36165dab9352a6dde322af7a2773831fe4062803
+ARG LS_VERSION=280
+ARG LS_SHA256=6aa9d1b4bd0d650bf766aaf80ec8c1b8a96f334b7463ab71828ddd5207b7c9b8
 ARG PODMAN_VERSION=6.2.1
 ARG PODMAN_SHA256=e2cb9cf9e3aa486cda4dea18036ee3c99af7a80a8145d49a16e6ea9c59bd4d2a
 
