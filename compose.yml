@@ -16,7 +16,7 @@ services:
       context: .
       args:
         LS_VERSION: ${LS_VERSION:-258}
-        LS_SHA256: ${LS_SHA256:-925c5e968328aecf528eaf6a418e928119f6e821b709b328f953d1896dc325ac}
+        LS_SHA256: ${LS_SHA256:-47a18a16de6b7dec4b7d53c9918a45af0f77c8382abe1752e92932817d998518}
         PODMAN_VERSION: ${PODMAN_VERSION:-6.2.1}
         PODMAN_SHA256: ${PODMAN_SHA256:-e2cb9cf9e3aa486cda4dea18036ee3c99af7a80a8145d49a16e6ea9c59bd4d2a}
     image: llama-swap-podman:local
